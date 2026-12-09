@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <!-- Warm cream sticker backdrop -->
+    <path android:fillColor="#FFF3E0" android:pathData="M0,0h128v128h-128z" />
+    <!-- White die-cut sticker outline -->
+    <path android:fillColor="#FFFFFF" android:pathData="M64,18 C90,18 106,36 106,62 C106,90 90,108 64,108 C38,108 22,90 22,62 C22,36 38,18 64,18 Z" />
+    <!-- Pug ears -->
+    <path android:fillColor="#4E342E" android:pathData="M34,42 C26,48 26,64 36,64 C40,56 42,46 34,42 Z" />
+    <path android:fillColor="#4E342E" android:pathData="M94,42 C102,48 102,64 92,64 C88,56 86,46 94,42 Z" />
+    <!-- Pug head -->
+    <path android:fillColor="#D7B38C" android:pathData="M64,28 C84,28 96,42 96,62 C96,82 82,94 64,94 C46,94 32,82 32,62 C32,42 44,28 64,28 Z" />
+    <!-- Forehead wrinkles -->
+    <path android:strokeColor="#A17B58" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M54,42 Q64,38 74,42" />
+    <path android:strokeColor="#A17B58" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M57,47 Q64,44 71,47" />
+    <!-- Muzzle -->
+    <path android:fillColor="#4E342E" android:pathData="M64,58 C75,58 82,65 82,74 C82,82 74,87 64,87 C54,87 46,82 46,74 C46,65 53,58 64,58 Z" />
+    <!-- Sleepy eyes -->
+    <path android:fillColor="#212121" android:pathData="M48,58 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#212121" android:pathData="M80,58 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M46.5,56.5 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78.5,56.5 m-1.5,0 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0" />
+    <!-- Nose -->
+    <path android:fillColor="#1B1C1A" android:pathData="M64,63 C68,63 70,65 69,68 C67,70 61,70 59,68 C58,65 60,63 64,63 Z" />
+    <!-- Rosy cheeks -->
+    <path android:fillColor="#F48FB1" android:fillAlpha="0.55" android:pathData="M42,69 m-5,0 a5,3 0 1,0 10,0 a5,3 0 1,0 -10,0" />
+    <path android:fillColor="#F48FB1" android:fillAlpha="0.55" android:pathData="M86,69 m-5,0 a5,3 0 1,0 10,0 a5,3 0 1,0 -10,0" />
+    <!-- Emerald coffee mug -->
+    <path android:fillColor="#005534" android:pathData="M48,79 H78 V100 C78,104 74,106 63,106 C52,106 48,104 48,100 Z" />
+    <path android:strokeColor="#005534" android:strokeWidth="4" android:pathData="M78,84 C86,84 86,96 78,96" />
+    <!-- Coffee steam -->
+    <path android:strokeColor="#FD7F49" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M56,75 Q54,70 57,66" />
+    <path android:strokeColor="#FD7F49" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M68,75 Q66,70 69,66" />
+</vector>

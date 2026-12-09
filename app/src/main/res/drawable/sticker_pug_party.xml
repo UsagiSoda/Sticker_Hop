@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <path android:fillColor="#FCE4EC" android:pathData="M0,0h128v128h-128z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,14 C90,14 106,36 106,66 C106,94 90,112 64,112 C38,112 22,94 22,66 C22,36 38,14 64,14 Z" />
+    <!-- Party hat -->
+    <path android:fillColor="#FD7F49" android:pathData="M64,14 L82,44 L46,44 Z" />
+    <path android:fillColor="#FFD54F" android:pathData="M64,14 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3" android:pathData="M54,32 L74,32" />
+    <!-- Ears -->
+    <path android:fillColor="#4E342E" android:pathData="M34,48 C26,54 26,68 36,68 C40,60 40,52 34,48 Z" />
+    <path android:fillColor="#4E342E" android:pathData="M94,48 C102,54 102,68 92,68 C88,60 88,52 94,48 Z" />
+    <!-- Head -->
+    <path android:fillColor="#D7B38C" android:pathData="M64,38 C83,38 96,50 96,68 C96,88 83,100 64,100 C45,100 32,88 32,68 C32,50 45,38 64,38 Z" />
+    <!-- Eyes -->
+    <path android:fillColor="#1B1C1A" android:pathData="M48,64 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#1B1C1A" android:pathData="M80,64 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M46.5,62 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78.5,62 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <!-- Muzzle -->
+    <path android:fillColor="#4E342E" android:pathData="M64,66 C75,66 82,73 82,81 C82,89 74,94 64,94 C54,94 46,89 46,81 C46,73 53,66 64,66 Z" />
+    <path android:fillColor="#FF6F91" android:pathData="M59,84 H69 V91 C69,95 59,95 59,91 Z" />
+    <path android:fillColor="#1B1C1A" android:pathData="M64,71 C68,71 70,73 68,76 C66,78 62,78 60,76 C58,73 60,71 64,71 Z" />
+    <!-- Confetti dots -->
+    <path android:fillColor="#005534" android:pathData="M22,28 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#A43D08" android:pathData="M106,30 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#FD7F49" android:pathData="M18,96 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    <path android:fillColor="#136F48" android:pathData="M108,94 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+</vector>

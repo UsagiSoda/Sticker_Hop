@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <path android:fillColor="#EDE7F6" android:pathData="M0,0h128v128h-128z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,18 C92,18 108,36 108,64 C108,92 92,110 64,110 C36,110 20,92 20,64 C20,36 36,18 64,18 Z" />
+    <!-- Perked ears -->
+    <path android:fillColor="#4E342E" android:pathData="M34,36 C24,40 24,56 36,58 C40,48 40,40 34,36 Z" />
+    <path android:fillColor="#4E342E" android:pathData="M94,36 C104,40 104,56 92,58 C88,48 88,40 94,36 Z" />
+    <!-- Head -->
+    <path android:fillColor="#D7B38C" android:pathData="M64,28 C83,28 96,42 96,62 C96,82 83,96 64,96 C45,96 32,82 32,62 C32,42 45,28 64,28 Z" />
+    <!-- Big wide surprised eyes -->
+    <path android:fillColor="#FFFFFF" android:pathData="M48,56 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M80,56 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#1B1C1A" android:pathData="M48,56 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#1B1C1A" android:pathData="M80,56 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M46,54 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M78,54 m-1.8,0 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <!-- Muzzle with O mouth -->
+    <path android:fillColor="#4E342E" android:pathData="M64,64 C74,64 80,71 80,79 C80,87 73,92 64,92 C55,92 48,87 48,79 C48,71 54,64 64,64 Z" />
+    <path android:fillColor="#1B1C1A" android:pathData="M64,68 C67,68 69,70 68,72 C66,74 62,74 60,72 C59,70 61,68 64,68 Z" />
+    <path android:fillColor="#FF6F91" android:pathData="M64,81 m-5,0 a5,6 0 1,0 10,0 a5,6 0 1,0 -10,0" />
+    <!-- Exclamation marks -->
+    <path android:fillColor="#FD7F49" android:pathData="M104,20 H110 V36 H104 Z" />
+    <path android:fillColor="#FD7F49" android:pathData="M107,43 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>

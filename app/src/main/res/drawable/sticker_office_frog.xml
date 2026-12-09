@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <path android:fillColor="#E0F2F1" android:pathData="M0,0h128v128h-128z" />
+    <!-- White sticker silhouette -->
+    <path android:fillColor="#FFFFFF" android:pathData="M64,16 C92,16 110,36 110,66 C110,94 92,112 64,112 C36,112 18,94 18,66 C18,36 36,16 64,16 Z" />
+    <!-- Frog eye bumps -->
+    <path android:fillColor="#4CAF50" android:pathData="M44,38 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+    <path android:fillColor="#4CAF50" android:pathData="M84,38 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+    <!-- Frog face -->
+    <path android:fillColor="#66BB6A" android:pathData="M64,34 C88,34 102,48 102,68 C102,88 86,98 64,98 C42,98 26,88 26,68 C26,48 40,34 64,34 Z" />
+    <!-- Eyes + glasses -->
+    <path android:fillColor="#FFFFFF" android:pathData="M44,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M84,38 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    <path android:fillColor="#1B1C1A" android:pathData="M45,39 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path android:fillColor="#1B1C1A" android:pathData="M83,39 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <!-- Square office glasses -->
+    <path android:strokeColor="#263238" android:strokeWidth="3" android:pathData="M33,31 H55 V47 H33 Z" />
+    <path android:strokeColor="#263238" android:strokeWidth="3" android:pathData="M73,31 H95 V47 H73 Z" />
+    <path android:strokeColor="#263238" android:strokeWidth="3" android:pathData="M55,38 H73" />
+    <!-- Unimpressed office mouth -->
+    <path android:strokeColor="#1B5E20" android:strokeWidth="3" android:strokeLineCap="round" android:pathData="M46,66 Q64,72 82,66" />
+    <!-- Shirt collar + tangerine necktie -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42,88 L64,100 L86,88 L90,104 H38 Z" />
+    <path android:fillColor="#FD7F49" android:pathData="M59,90 H69 L66,100 L70,110 L64,116 L58,110 L62,100 Z" />
+</vector>

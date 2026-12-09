@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <path android:fillColor="#FCE4EC" android:pathData="M0,0h128v128h-128z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,14 C92,14 108,34 108,64 C108,94 92,112 64,112 C36,112 20,94 20,64 C20,34 36,14 64,14 Z" />
+    <!-- Tall llama ears -->
+    <path android:fillColor="#F5EFE6" android:pathData="M42,20 C36,20 34,38 44,48 L52,42 C50,28 46,20 42,20 Z" />
+    <path android:fillColor="#F5EFE6" android:pathData="M86,20 C92,20 94,38 84,48 L76,42 C78,28 82,20 86,20 Z" />
+    <path android:fillColor="#F8BBD0" android:pathData="M43,26 C40,28 40,38 45,44 L49,40 C48,32 45,26 43,26 Z" />
+    <path android:fillColor="#F8BBD0" android:pathData="M85,26 C88,28 88,38 83,44 L79,40 C80,32 83,26 85,26 Z" />
+    <!-- Fluffy llama neck & head -->
+    <path android:fillColor="#EFE5D8" android:pathData="M44,74 H84 V108 H44 Z" />
+    <path android:fillColor="#FFF8F0" android:pathData="M64,34 C82,34 94,46 94,64 C94,80 82,92 64,92 C46,92 34,80 34,64 C34,46 46,34 64,34 Z" />
+    <!-- Fluffy wool tuft -->
+    <path android:fillColor="#FFFFFF" android:pathData="M56,34 m-9,0 a9,8 0 1,0 18,0 a9,8 0 1,0 -18,0" />
+    <path android:fillColor="#FFFFFF" android:pathData="M72,34 m-9,0 a9,8 0 1,0 18,0 a9,8 0 1,0 -18,0" />
+    <!-- Dramatic dark sunglasses -->
+    <path android:fillColor="#1B1C1A" android:pathData="M37,54 H60 C60,64 54,68 48,68 C41,68 37,63 37,54 Z" />
+    <path android:fillColor="#1B1C1A" android:pathData="M68,54 H91 C91,63 87,68 80,68 C74,68 68,64 68,54 Z" />
+    <path android:strokeColor="#1B1C1A" android:strokeWidth="3" android:pathData="M58,56 H70" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="2" android:strokeAlpha="0.6" android:pathData="M42,58 L48,64 M73,58 L79,64" />
+    <!-- Sassy nose & smirk -->
+    <path android:fillColor="#7B3135" android:pathData="M64,71 L68,75 L64,77 L60,75 Z" />
+    <path android:strokeColor="#7B3135" android:strokeWidth="2.5" android:strokeLineCap="round" android:pathData="M56,81 Q64,85 74,79" />
+    <!-- Dramatic scarf -->
+    <path android:fillColor="#7B3135" android:pathData="M40,90 H88 V102 H40 Z" />
+    <path android:fillColor="#FD7F49" android:pathData="M48,90 H56 V102 H48 Z M72,90 H80 V102 H72 Z" />
+</vector>

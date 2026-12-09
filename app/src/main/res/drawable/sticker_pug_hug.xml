@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp"
+    android:height="128dp"
+    android:viewportWidth="128"
+    android:viewportHeight="128">
+    <path android:fillColor="#FFF8E1" android:pathData="M0,0h128v128h-128z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M64,18 C92,18 108,36 108,64 C108,92 92,110 64,110 C36,110 20,92 20,64 C20,36 36,18 64,18 Z" />
+    <!-- Ears -->
+    <path android:fillColor="#4E342E" android:pathData="M34,40 C26,46 26,60 36,60 C40,52 40,44 34,40 Z" />
+    <path android:fillColor="#4E342E" android:pathData="M94,40 C102,46 102,60 92,60 C88,52 88,44 94,40 Z" />
+    <!-- Head -->
+    <path android:fillColor="#D7B38C" android:pathData="M64,28 C83,28 96,42 96,62 C96,82 83,96 64,96 C45,96 32,82 32,62 C32,42 45,28 64,28 Z" />
+    <!-- Loving eyes -->
+    <path android:strokeColor="#212121" android:strokeWidth="3.2" android:strokeLineCap="round" android:pathData="M45,56 Q50,51 55,56" />
+    <path android:strokeColor="#212121" android:strokeWidth="3.2" android:strokeLineCap="round" android:pathData="M73,56 Q78,51 83,56" />
+    <!-- Muzzle -->
+    <path android:fillColor="#4E342E" android:pathData="M64,58 C74,58 80,64 80,72 C80,79 73,84 64,84 C55,84 48,79 48,72 C48,64 54,58 64,58 Z" />
+    <path android:fillColor="#1B1C1A" android:pathData="M64,62 C67,62 69,64 68,67 C66,69 62,69 60,67 C59,64 61,62 64,62 Z" />
+    <!-- Big red/tangerine heart held by paws -->
+    <path android:fillColor="#E53935" android:pathData="M64,106 C64,106 42,92 42,80 C42,73 48,69 54,69 C58,69 62,72 64,75 C66,72 70,69 74,69 C80,69 86,73 86,80 C86,92 64,106 64,106 Z" />
+    <!-- Paws hugging heart -->
+    <path android:fillColor="#D7B38C" android:pathData="M38,78 C34,82 36,92 44,92 C48,92 50,86 46,80 Z" />
+    <path android:fillColor="#D7B38C" android:pathData="M90,78 C94,82 92,92 84,92 C80,92 78,86 82,80 Z" />
+</vector>
